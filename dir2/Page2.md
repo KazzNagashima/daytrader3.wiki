@@ -4,5 +4,6 @@ Page2
 ## Sub Title-1
 Boddy Message.
 
-![Cap2](wiki/dir2/image/DspCapture002.png "Cap2")
+![Cap2](/wiki/dir2/image/DspCapture002.png "Cap2")
+![002](/dir2/image/DspCapture002.png "002")
 ![002](dir2/image/DspCapture002.png "002")
